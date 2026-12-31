@@ -1,32 +1,19 @@
-### Olá! Eu sou Elzafan 👋
+![Elzafan Filho — Fotografia e código](./estudio.svg)
 
-- 🌱 Estudando Python e HTML & JS
-- 📫 Contate-me no email: contatoelzafanfilho@gmail.com
-- 😄 Pronouns: ele/dele
+[**Ver fotografias ↗**](https://www.instagram.com/elzafan_filho/)　 · 　[Contato profissional ↗](mailto:contatoelzafanfilho@gmail.com)　 · 　ele/dele
 
-##
+## Do ensaio ao código
 
-<div align="center">
-  <a href="https://github.com/Elzafan06">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Elzafan06&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-</div>
+Sou fotógrafo e desenvolvo ferramentas para o meu próprio estúdio. Faço *vibe coding* a partir de perguntas que surgem no set. Onde posicionar a câmera? Como ensaiar um movimento antes de gravar?
 
-##
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  </div>
-  
-##
-  
-<div> 
-   <a href="https://www.instagram.com/elzafan_filho/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:contatoelzafanfilho@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+No **e.planner**, estou transformando roteiros em guias visuais. Uso **Blender** para estudar gesto e caimento da roupa, **Python** para automatizar cenas e **JavaScript e HTML** para levar esses estudos ao navegador.
 
-   ![Snake animation](https://github.com/Elzafan06/Elzafan06/blob/output/github-contribution-grid-snake.svg)
-  
-  </div>
-  
-  ##
+### Caderno de desenvolvimento
+
+| Área | Repositório público |
+| --- | --- |
+| Aplicativos móveis | [React Native com Expo](https://github.com/Elzafan06/React_Native_w_Expo) |
+| Interfaces híbridas | [Ionic](https://github.com/Elzafan06/Ionic-Elza-Francisco) |
+| Primeiros experimentos | [First Repository](https://github.com/Elzafan06/First_Repository) |
+
+**Projetos e ensaios** · [contatoelzafanfilho@gmail.com](mailto:contatoelzafanfilho@gmail.com)
