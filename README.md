@@ -1,14 +1,38 @@
-![Elzafan Filho — Fotografia e código](./estudio.svg)
+<div align="center">
 
-[**Ver fotografias ↗**](https://www.instagram.com/elzafan_filho/)　 · 　[Contato profissional ↗](mailto:contatoelzafanfilho@gmail.com)　 · 　ele/dele
+![elzafan. | Criatividade em movimento](./assets/elzafan-editorial.svg)
+
+**Fotógrafo · Videomaker · Criador de ferramentas digitais**
+
+[Portfólio](https://elzafan-site.pages.dev/) · [Instagram](https://www.instagram.com/elzafan.r/) · [Contato profissional](mailto:contatoelzafanfilho@gmail.com)
+
+</div>
 
 ## Do ensaio ao código
 
-Sou fotógrafo e desenvolvo ferramentas para o meu próprio estúdio. Faço *vibe coding* a partir de perguntas que surgem no set. Onde posicionar a câmera? Como ensaiar um movimento antes de gravar?
+Sou Elzafan Filho, fotógrafo e videomaker de Recife. A fotografia é meu ponto de partida: esporte, retratos, eventos e projetos autorais. Crio ferramentas que resolvem problemas reais do meu fluxo de trabalho, e estudo formas de combinar narrativa visual, design e desenvolvimento.
 
-No **e.planner**, estou transformando roteiros em guias visuais. Uso **Blender** para estudar gesto e caimento da roupa, **Python** para automatizar cenas e **JavaScript e HTML** para levar esses estudos ao navegador.
+A ideia é simples: fazer a tecnologia servir à criatividade.
 
-### Caderno de desenvolvimento
+## Meu estúdio digital
+
+![Projetos e.planner, e.finance, e.life e Hub Kit](./assets/ecossistema.svg)
+
+- **e.planner:** planejamento editorial, roteiros e guias visuais de gravação.
+- **e.finance:** organização financeira pessoal, metas e acompanhamento.
+- **e.life:** organização da rotina, hábitos e bem-estar.
+- **Hub Kit:** kit completo para fotógrafos, videomakers e social media.
+- **Portfólio:** fotografia e audiovisual, com uma estrutura de serviços clara.
+
+Os projetos são mantidos em repositórios privados enquanto evoluem. Aqui apresento a direção e a finalidade de cada um, não dados pessoais, informações de clientes ou ambientes internos.
+
+## Em estudo e desenvolvimento
+
+**Fotografia e narrativa visual** · Lightroom · CapCut · Blender
+
+**Desenvolvimento e experimentação** · HTML · CSS · JavaScript · Python · React Native
+
+## Caderno de desenvolvimento
 
 | Área | Repositório público |
 | --- | --- |
@@ -16,4 +40,10 @@ No **e.planner**, estou transformando roteiros em guias visuais. Uso **Blender**
 | Interfaces híbridas | [Ionic](https://github.com/Elzafan06/Ionic-Elza-Francisco) |
 | Primeiros experimentos | [First Repository](https://github.com/Elzafan06/First_Repository) |
 
-**Projetos e ensaios** · [contatoelzafanfilho@gmail.com](mailto:contatoelzafanfilho@gmail.com)
+<div align="center">
+
+**Criatividade em movimento.** 📷
+
+ele/dele · Recife, PE
+
+</div>
