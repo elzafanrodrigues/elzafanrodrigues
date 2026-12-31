@@ -36,9 +36,9 @@ Os projetos são mantidos em repositórios privados enquanto evoluem. Aqui apres
 
 | Área | Repositório público |
 | --- | --- |
-| Aplicativos móveis | [React Native com Expo](https://github.com/Elzafan06/React_Native_w_Expo) |
-| Interfaces híbridas | [Ionic](https://github.com/Elzafan06/Ionic-Elza-Francisco) |
-| Primeiros experimentos | [First Repository](https://github.com/Elzafan06/First_Repository) |
+| Aplicativos móveis | [React Native com Expo](https://github.com/elzafanrodrigues/React_Native_w_Expo) |
+| Interfaces híbridas | [Ionic](https://github.com/elzafanrodrigues/Ionic-Elza-Francisco) |
+| Primeiros experimentos | [First Repository](https://github.com/elzafanrodrigues/First_Repository) |
 
 <div align="center">
 
